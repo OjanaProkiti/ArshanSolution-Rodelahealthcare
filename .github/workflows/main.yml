@@ -27,6 +27,6 @@ jobs:
 
     - name: Run tests
       env:
-        AGENTOPS_API_KEY: ${{ secrets.AGENTOPS_API_KEY }}
+        AGENTOPS_API_KEY: {{$.secrets.AGENTOPS_API_KEY}}
       run: |
         pytest
